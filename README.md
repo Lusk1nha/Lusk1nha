@@ -1,56 +1,36 @@
-# 👨‍💻 Lucas Pedro da Hora
-### Full Stack Developer Senior | Especialista em React, Node.js & Rust
+# Lucas Pedro da Hora
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/olucaspedro/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:lucaspedro517@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://github.com/Lusk1nha">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+Senior Full Stack Developer based in São Paulo, Brazil. I build production
+systems end to end — from PostgreSQL schemas and NestJS APIs to React and
+Next.js interfaces — with Clean Architecture, DDD, and pragmatic AI automation.
 
----
+**Portfolio:** [lucaspedro.dev](https://lucaspedro.dev) · **LinkedIn:** [in/olucaspedro](https://www.linkedin.com/in/olucaspedro/)
 
-### 📋 Resumo Profissional
-Desenvolvedor com **4 anos de experiência** na criação de sistemas web de alta performance. Atualmente atuo na **Hub Brasil**, onde foco na arquitetura de plataformas escaláveis e integração de serviços em nuvem. Tenho sólida vivência com Inteligência Artificial (LLMs) e prezo por um código limpo, tipagem estrita e arquitetura bem definida.
+## What I do
 
-- **Localização:** São Paulo, SP
-- **Formação:** Analista e Desenvolvedor de Sistemas
+- **Frontend:** React, Next.js, TypeScript (strict), Tailwind CSS, shadcn/ui
+- **Backend:** Node.js, NestJS, PostgreSQL, event-driven workflows
+- **Architecture:** Clean Architecture, DDD, SOLID, modular monoliths
+- **AI in production:** LLM integrations, embeddings, and intelligent search
+  in real operational workflows
+- **Also:** Rust + Tauri desktop apps, local-first tooling
 
----
+## Recent impact
 
-### 🛠️ Tecnologias e Especialidades
+- Increased delivery throughput on the Workflow platform by roughly **5x**
+- Helping build the internal system that maps the agency's end-to-end workflow
+- Cut a central shared package by about **70%**, simplifying every consumer
 
-| Área | Tecnologias Principal |
-| :--- | :--- |
-| **Frontend** | React, Next.js, TypeScript (Strict), Tailwind CSS, Shadcn |
-| **Backend** | Node.js (NestJS, Fastify), Rust (Axum, FFI), Python (FastAPI) |
-| **Cloud & Infra** | Google Cloud (GCP), AWS, Docker |
-| **Inteligência Artificial** | Integração com GPT-4, Embeddings e buscas inteligentes (Atlas Search) |
-| **Arquitetura** | DDD (Domain-Driven Design), Microsserviços e Mensageria (RabbitMQ) |
+## Selected projects
 
----
+- **[Baixou](https://github.com/Lusk1nha/baixou)** — local-first price tracker
+  for the system tray (Tauri 2, Rust, React, SQLite), published with releases
+- **[Nexus Helpdesk](https://github.com/Lusk1nha/nexus-helpdesk)** — multi-tenant
+  B2B support platform with local-first AI/RAG (Rust, Axum, Ollama, Qdrant)
+- **[Conduit](https://github.com/Lusk1nha/conduit)** — local-first developer
+  environment orchestrator with secure webhook tunneling (Rust, Tauri, React)
+- **[Portfolio](https://github.com/Lusk1nha/portfolio)** — this site: DDD +
+  Clean Architecture, five languages, prerendered and tested end to end
 
-### 🚀 Experiência e Projetos Recentes
-
-*   **Hub Brasil (Senior):** Desenvolvimento e evolução da plataforma Workflow, aplicando DDD e utilizando NestJS, React e GCP.
-*   **Class Solutions (Pleno):** Implementação de IA para automação de respostas em chatbots e criação de sistemas de busca avançada com MongoDB Atlas Search.
-*   **Desenvolvimento Desktop:** Criando o *Universal Audio Manager*, uma ferramenta de gerenciamento de áudio utilizando **Rust** e **Tauri**.
-*   **Componentização:** Criação de bibliotecas reutilizáveis publicadas em registro privado NPM para otimização de fluxos internos.
-
----
-
-### ⚡ Além da Programação
-*   🏃‍♂️ **Corrida:** Praticante frequente de corridas de 5km e 10km.
-*   ☕ **Café:** Apreciador de cafés especiais e métodos de preparo.
-*   🏍️ **Jogos:** Aprecio bastante jogos indies.
-
----
-
-### 🤝 Vamos nos conectar?
-Estou sempre aberto a discutir novas tecnologias, arquitetura de software e soluções baseadas em IA. 
-📧 **lucaspedro517@gmail.com**
+Always interested in software architecture, intelligent automation, and
+products that solve real operational problems.
